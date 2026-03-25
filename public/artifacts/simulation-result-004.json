@@ -1,0 +1,7 @@
+﻿{
+  "runId": "sim-004",
+  "generatedAt": "2026-03-04",
+  "inputProfile": "model-a candidate bundle 7",
+  "status": "baseline-match",
+  "summary": "Virtual simulator output aligned within expected variance for the current validation scenario."
+}

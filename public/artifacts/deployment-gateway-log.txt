@@ -1,0 +1,4 @@
+﻿[2026-03-06 09:11:08] INFO gateway health probe passed
+[2026-03-06 09:14:13] INFO internal route staged for text workspace
+[2026-03-06 09:21:48] WARN storage retention policy pending final review
+[2026-03-06 09:29:02] INFO audit log stream connected to artifact store

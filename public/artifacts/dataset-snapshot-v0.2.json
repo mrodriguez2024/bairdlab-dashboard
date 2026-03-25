@@ -1,0 +1,7 @@
+﻿{
+  "version": "v0.2",
+  "generatedAt": "2026-03-01",
+  "entities": 1248,
+  "schema": ["material_id", "composition", "processing_window", "performance_band", "source_ref"],
+  "notes": "Placeholder snapshot for the Phase 1 hub starter. Replace with a secured internal export in production."
+}
