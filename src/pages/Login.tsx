@@ -30,10 +30,14 @@ const Login: React.FC = () => {
           <p>Phase 1 implementation for secure internal tracking of readiness, tracks, and AI model workflows.</p>
           <div className="auth-credentials">
             <div className="auth-credential small">
-              <strong>Admin:</strong> admin / BairdAdmin!2026
+              <strong>Admin:</strong>
+              {' '}
+              admin / BairdAdmin!2026
             </div>
             <div className="auth-credential small">
-              <strong>Dev:</strong> dev / BairdDev!2026
+              <strong>Dev:</strong>
+              {' '}
+              dev / BairdDev!2026
             </div>
           </div>
         </div>

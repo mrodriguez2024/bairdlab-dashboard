@@ -1,4 +1,6 @@
-import React, { createContext, useState, useContext, useEffect } from 'react';
+import React, {
+  createContext, useState, useContext, useEffect, useMemo,
+} from 'react';
 
 interface User {
   id: string;
@@ -21,7 +23,6 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
   const [isLoading, setIsLoading] = useState(true);
 
   useEffect(() => {
-    // Check for existing session in localStorage or via API
     const savedUser = localStorage.getItem('baird_user');
     if (savedUser) {
       setUser(JSON.parse(savedUser));
@@ -39,8 +40,12 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
     localStorage.removeItem('baird_user');
   };
 
+  const value = useMemo(() => ({
+    user, login, logout, isLoading,
+  }), [user, isLoading]);
+
   return (
-    <AuthContext.Provider value={{ user, login, logout, isLoading }}>
+    <AuthContext.Provider value={value}>
       {children}
     </AuthContext.Provider>
   );

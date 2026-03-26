@@ -1,7 +1,6 @@
 import React, { useEffect, useState } from 'react';
-import api from '../api';
 import { Link } from 'react-router-dom';
-import { LayoutDashboard, Database, BookOpen, Layers, CheckCircle2, Clock, PlayCircle } from 'lucide-react';
+import api from '../api';
 
 interface LabState {
   phase: any;
@@ -25,13 +24,21 @@ const Dashboard: React.FC = () => {
     <div className="layout-grid dashboard-grid">
       <div className="hero panel">
         <div className="hero-copy">
-          <span className="eyebrow">Level: {state.phase.code}</span>
+          <span className="eyebrow">
+            Level:
+            {state.phase.code}
+          </span>
           <h2>{state.phase.name}</h2>
           <p>{state.phase.objective}</p>
           <div className="hero-actions">
             {state.announcements.map((ann) => (
               <div key={ann.id} className="stat-pill">
-                <strong>{ann.label}:</strong> {ann.detail}
+                <strong>
+                  {ann.label}
+                  :
+                </strong>
+                {' '}
+                {ann.detail}
               </div>
             ))}
           </div>
@@ -39,7 +46,10 @@ const Dashboard: React.FC = () => {
         <div className="hero-viz">
           <div className="progress-ring" style={{ '--progress': state.phase.overallProgress } as any}>
             <div className="progress-ring-content">
-              <span className="progress-ring-value">{state.phase.overallProgress}%</span>
+              <span className="progress-ring-value">
+                {state.phase.overallProgress}
+                %
+              </span>
               <span className="eyebrow">Readiness</span>
             </div>
           </div>
@@ -56,15 +66,26 @@ const Dashboard: React.FC = () => {
             <Link key={track.id} to={`/track/${track.id}`} className="card">
               <div className="card-header">
                 <h3>{track.name}</h3>
-                <span className={`track-pill color-${track.accent}`}>{track.progress}%</span>
+                <span className={`track-pill color-${track.accent}`}>
+                  {track.progress}
+                  %
+                </span>
               </div>
               <p className="small">{track.purpose}</p>
               <div className="progress-line">
-                <span style={{ width: `${track.progress}%` }}></span>
+                <span style={{ width: `${track.progress}%` }} />
               </div>
               <div className="count-row">
-                <span className="small muted">{track.counts.Completed} Done</span>
-                <span className="small muted">{track.counts['In Progress']} Active</span>
+                <span className="small muted">
+                  {track.counts.Completed}
+                  {' '}
+                  Done
+                </span>
+                <span className="small muted">
+                  {track.counts['In Progress']}
+                  {' '}
+                  Active
+                </span>
               </div>
             </Link>
           ))}

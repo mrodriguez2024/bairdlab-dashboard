@@ -1,7 +1,9 @@
 import React, { useEffect, useState } from 'react';
 import { useParams, Link } from 'react-router-dom';
+import {
+  ArrowLeft, CheckCircle2, Clock, Circle,
+} from 'lucide-react';
 import api from '../api';
-import { ArrowLeft, CheckCircle2, Clock, Circle } from 'lucide-react';
 
 const TrackDetail: React.FC = () => {
   const { id } = useParams();
@@ -29,7 +31,9 @@ const TrackDetail: React.FC = () => {
     <div className="section">
       <div className="section-header">
         <Link to="/" className="btn btn-ghost">
-          <ArrowLeft size={18} /> Back
+          <ArrowLeft size={18} />
+          {' '}
+          Back
         </Link>
       </div>
       <div className="Hero panel track-overview">
